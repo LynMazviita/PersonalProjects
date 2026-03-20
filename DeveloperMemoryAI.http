@@ -1,0 +1,6 @@
+@DeveloperMemoryAI_HostAddress = http://localhost:5185
+
+GET {{DeveloperMemoryAI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
